@@ -1,0 +1,57 @@
+{
+  "repo": "HP-OMEN-Intel-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "HP OMEN Intel",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for HP OMEN Intel (5 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "hp",
+    "omen"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/HP/OMEN/暗影精灵2 Pro 15-ax",
+      "slug": "hp-omen-2-pro-15-ax-efi",
+      "title_en": "HP OMEN 2 Pro 15-ax",
+      "folder": "HP-OMEN-2-Pro-15-ax",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HP/OMEN/惠普暗影3 Laptop 15-ce0xx",
+      "slug": "hp-omen-3-laptop-15-ce0xx-efi",
+      "title_en": "HP OMEN 3 Laptop 15-ce0xx",
+      "folder": "HP-OMEN-3-Laptop-15-ce0xx",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HP/OMEN/暗影精灵4 5 Laptop 15 dc1xxx",
+      "slug": "hp-omen-4-5-laptop-15-dc1xxx-efi",
+      "title_en": "HP OMEN 4 5 Laptop 15 dc1xxx",
+      "folder": "HP-OMEN-4-5-Laptop-15-dc1xxx",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HP/OMEN/暗影精灵6 2020 Laptop 15-ek0xxx ep0xxx",
+      "slug": "hp-omen-6-2020-laptop-15-ek0xxx-ep0xxx-efi",
+      "title_en": "HP OMEN 6 2020 Laptop 15-ek0xxx ep0xxx",
+      "folder": "HP-OMEN-6-2020-Laptop-15-ek0xxx-ep0xxx",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HP/OMEN/暗影精灵6升级版 Laptop 15-ek1xxx",
+      "slug": "hp-omen-6-laptop-15-ek1xxx-efi",
+      "title_en": "HP OMEN 6 Plus Laptop 15-ek1xxx",
+      "folder": "HP-OMEN-6-Plus-Laptop-15-ek1xxx",
+      "version": "1.0.8"
+    }
+  ]
+}
