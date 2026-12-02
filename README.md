@@ -17,11 +17,11 @@
 
 ## Supported Models
 
-- **HP OMEN 2 Pro 15-ax** — [EFI Download](https://github.com/ocboot/HP-OMEN-Intel-Hackintosh-EFI/releases/download/latest/HP-OMEN-2-Pro-15-ax-EFI.7z) · [Details](https://ocboot.com/hp-omen-2-pro-15-ax-efi/)
-- **HP OMEN 3 Laptop 15-ce0xx** — [EFI Download](https://github.com/ocboot/HP-OMEN-Intel-Hackintosh-EFI/releases/download/latest/HP-OMEN-3-Laptop-15-ce0xx-EFI.7z) · [Details](https://ocboot.com/hp-omen-3-laptop-15-ce0xx-efi/)
-- **HP OMEN 4 5 Laptop 15 dc1xxx** — [EFI Download](https://github.com/ocboot/HP-OMEN-Intel-Hackintosh-EFI/releases/download/latest/HP-OMEN-4-5-Laptop-15-dc1xxx-EFI.7z) · [Details](https://ocboot.com/hp-omen-4-5-laptop-15-dc1xxx-efi/)
-- **HP OMEN 6 2020 Laptop 15-ek0xxx ep0xxx** — [EFI Download](https://github.com/ocboot/HP-OMEN-Intel-Hackintosh-EFI/releases/download/latest/HP-OMEN-6-2020-Laptop-15-ek0xxx-ep0xxx-EFI.7z) · [Details](https://ocboot.com/hp-omen-6-2020-laptop-15-ek0xxx-ep0xxx-efi/)
-- **HP OMEN 6 Plus Laptop 15-ek1xxx** — [EFI Download](https://github.com/ocboot/HP-OMEN-Intel-Hackintosh-EFI/releases/download/latest/HP-OMEN-6-Plus-Laptop-15-ek1xxx-EFI.7z) · [Details](https://ocboot.com/hp-omen-6-laptop-15-ek1xxx-efi/)
+- **HP OMEN 2 Pro 15-ax** — [EFI Download](https://github.com/ocboot/HP-OMEN-Intel-Hackintosh-EFI/releases/download/latest/HP-OMEN-2-Pro-15-ax-EFI.7z) · [Details](https://ocboot.com/hp-omen-2-pro-15-ax-hackintosh-efi/)
+- **HP OMEN 3 Laptop 15-ce0xx** — [EFI Download](https://github.com/ocboot/HP-OMEN-Intel-Hackintosh-EFI/releases/download/latest/HP-OMEN-3-Laptop-15-ce0xx-EFI.7z) · [Details](https://ocboot.com/hp-omen-3-laptop-15-ce0xx-hackintosh-efi/)
+- **HP OMEN 4 5 Laptop 15 dc1xxx** — [EFI Download](https://github.com/ocboot/HP-OMEN-Intel-Hackintosh-EFI/releases/download/latest/HP-OMEN-4-5-Laptop-15-dc1xxx-EFI.7z) · [Details](https://ocboot.com/hp-omen-4-5-laptop-15-dc1xxx-hackintosh-efi/)
+- **HP OMEN 6 2020 Laptop 15-ek0xxx ep0xxx** — [EFI Download](https://github.com/ocboot/HP-OMEN-Intel-Hackintosh-EFI/releases/download/latest/HP-OMEN-6-2020-Laptop-15-ek0xxx-ep0xxx-EFI.7z) · [Details](https://ocboot.com/hp-omen-6-2020-laptop-15-ek0xxx-ep0xxx-hackintosh-efi/)
+- **HP OMEN 6 Plus Laptop 15-ek1xxx** — [EFI Download](https://github.com/ocboot/HP-OMEN-Intel-Hackintosh-EFI/releases/download/latest/HP-OMEN-6-Plus-Laptop-15-ek1xxx-EFI.7z) · [Details](https://ocboot.com/hp-omen-6-laptop-15-ek1xxx-hackintosh-efi/)
 
 ## Installation Guide
 
